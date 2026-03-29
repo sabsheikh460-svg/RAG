@@ -1,0 +1,9 @@
+crewai
+langchain
+langchain-community
+langchain-chroma
+chromadb
+pypdf
+python-dotenv
+groq
+streamlit
